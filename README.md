@@ -6,6 +6,20 @@ Trago experiência em gestão de pessoas, cultura e desenvolvimento de lideranç
 
 ## Projetos em destaque
 
+### [Agente de onboarding em RH com CrewAI](https://github.com/gsasr/hr-onboarding-agent)
+
+Quando as regras de onboarding estão dispersas, o RH precisa juntar tarefas, responsáveis e prazos antes de cada admissão. O agente monta um checklist por função, vincula cada tarefa à política correspondente e encaminha o resultado para revisão humana. Se faltar um dado obrigatório ou houver políticas conflitantes, o fluxo sinaliza o problema antes de gerar o checklist.
+
+**Experimente a demo com Python 3.12.** Clone o repositório e rode o cenário completo. Os dados e as políticas são fictícios. O modo de demonstração usa regras determinísticas e dispensa chave de API e dependências externas.
+
+```bash
+git clone https://github.com/gsasr/hr-onboarding-agent.git
+cd hr-onboarding-agent
+python onboarding.py completo --demo --formato md
+```
+
+[Veja os três cenários da demo](https://github.com/gsasr/hr-onboarding-agent#experimente-em-um-minuto) · [Como rodar com CrewAI](https://github.com/gsasr/hr-onboarding-agent#rodar-com-crewai)
+
 | Projeto | O que você pode ver | Por onde começar |
 | --- | --- | --- |
 | **[Nora](https://github.com/gsasr/dio-lab-nora-nr1)** | Assistente de orientação sobre NR-1 para RH e SST, com base versionada, citações e avaliação de recusas. | [Casos do conjunto de avaliação](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/data/golden_set.jsonl) · [Métricas](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/docs/04-metricas.md) |
