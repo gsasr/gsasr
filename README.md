@@ -6,7 +6,7 @@
 
 *Building practical AI, analytics, and automation projects for people operations and business value.*
 
-[**Explore Nora**](https://gsasr.github.io/dio-lab-nora-nr1/) · [**Explore the onboarding project**](https://github.com/gsasr/hr-onboarding-agent) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [Public repositories](https://github.com/gsasr?tab=repositories&type=public)
+[**Explore Voice Intake Lab**](https://gsasr.github.io/voice-intake-lab/) · [**Explore Nora**](https://gsasr.github.io/dio-lab-nora-nr1/) · [**Explore the onboarding project**](https://github.com/gsasr/hr-onboarding-agent) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [Public repositories](https://github.com/gsasr?tab=repositories&type=public)
 
 **[Português](#português) | [English](#english)**
 
@@ -27,7 +27,7 @@ Sou **Gabriel Santa Rosa**, executivo de RH e fundador da **ValoraLab**. Minha t
 | --- | --- | --- |
 | **[HR Onboarding Agent](https://github.com/gsasr/hr-onboarding-agent)** | Como estruturar onboarding com tarefas, prazos, políticas rastreáveis e supervisão humana? | **[Demo interativa](https://gsasr.github.io/hr-onboarding-agent/)** · [Código Python/CrewAI](https://github.com/gsasr/hr-onboarding-agent/blob/main/onboarding.py) · [Arquitetura](https://github.com/gsasr/hr-onboarding-agent/blob/main/docs/ARCHITECTURE.md) |
 | **[Nora — NR-1 Lab](https://github.com/gsasr/dio-lab-nora-nr1)** | Como organizar orientação fundamentada e avaliar segurança de respostas sobre NR-1? | **[Demo interativa](https://gsasr.github.io/dio-lab-nora-nr1/)** · [Avaliação técnica](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/docs/06-avaliacao-fase-2.md) |
-| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Como transformar registros de áudio em dados estruturados, com validação humana antes do registro? | [Exemplo fictício](https://github.com/gsasr/voice-intake-lab#exemplo-um-registro-de-reuni%C3%A3o-de-rh) · [Testes](https://github.com/gsasr/voice-intake-lab/actions/workflows/tests.yml) |
+| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Como transformar registros de áudio em dados estruturados, com validação humana antes do registro? | **[Demo interativa](https://gsasr.github.io/voice-intake-lab/)** · [Avaliação técnica](https://github.com/gsasr/voice-intake-lab/blob/main/docs/avaliacao.md) |
 | **[DIO Agent na Prática](https://github.com/gsasr/dio-agent-na-pratica)** | Como avaliar um agente educacional de IA com critérios explícitos? | [Rubrica](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/avaliacao.md) · [Validação](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/validacao-pratica.md) |
 
 ### Como avalio uma entrega
@@ -57,7 +57,7 @@ I approach each project from the **business challenge first** and publish execut
 | --- | --- | --- |
 | **[HR Onboarding Agent](https://github.com/gsasr/hr-onboarding-agent)** | Deterministic, traceable HR workflows with a separate optional CrewAI integration | [Interactive demo](https://gsasr.github.io/hr-onboarding-agent/) · [Architecture](https://github.com/gsasr/hr-onboarding-agent/blob/main/docs/ARCHITECTURE.md) |
 | **[Nora — NR-1 Lab](https://github.com/gsasr/dio-lab-nora-nr1)** | Evaluating policy-grounded answers and safe refusal behavior | **[Interactive demo](https://gsasr.github.io/dio-lab-nora-nr1/)** · [Technical evaluation](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/docs/06-avaliacao-fase-2.md) |
-| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Speech-to-structured-data workflow with human confirmation | [Fictional example](https://github.com/gsasr/voice-intake-lab#exemplo-um-registro-de-reuni%C3%A3o-de-rh) |
+| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Speech-to-structured-data workflow with human confirmation | **[Interactive demo](https://gsasr.github.io/voice-intake-lab/)** · [Technical evaluation](https://github.com/gsasr/voice-intake-lab/blob/main/docs/avaliacao.md) |
 | **[DIO Agent na Prática](https://github.com/gsasr/dio-agent-na-pratica)** | Documented evaluation of an educational agent | [Evaluation rubric](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/avaliacao.md) |
 
 **My principle:** technology can expand execution capacity, while judgment, governance, and responsibility remain human. I clearly distinguish **live AI inference**, **deterministic processing**, and **pre-generated outputs**.
