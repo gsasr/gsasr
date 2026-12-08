@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 290" role="img" aria-labelledby="title desc">
+<title id="title">Gabriel Santa Rosa — Applied AI for HR &amp; Business</title>
+<desc id="desc">Personal portfolio design. Executive experience, business strategy, applied AI and human responsibility.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1422"/><stop offset="1" stop-color="#18354a"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#6e98a4" opacity=".22"/></pattern></defs>
+<rect width="1280" height="290" rx="16" fill="url(#bg)"/><rect width="1280" height="290" rx="16" fill="url(#dots)"/>
+<path d="M940 0 Q1050 120 1240 85 M990 290 Q1110 190 1280 227" fill="none" stroke="#bfea70" stroke-width="1.7" opacity=".3"/>
+<g transform="translate(67 55)"><rect width="57" height="57" rx="16" fill="#1a3442" stroke="#bfea70" stroke-width="2"/><text x="16" y="40" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#bfea70">G</text><circle cx="45" cy="39" r="3" fill="#bfea70"/></g>
+<text x="145" y="90" font-family="Arial,sans-serif" font-size="17" letter-spacing="4" fill="#c0d5df">GABRIEL SANTA ROSA</text>
+<text x="67" y="165" font-family="Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#ffffff">HR strategy meets</text>
+<text x="67" y="214" font-family="Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#bfea70">applied intelligence.</text>
+<text x="69" y="258" font-family="Arial,sans-serif" font-size="15" fill="#a6bfcb">HR EXECUTIVE  /  AI BUILDER  /  BUSINESS VALUE  /  HUMAN ACCOUNTABILITY</text>
+<g transform="translate(1038 94)" fill="none" stroke="#bfea70" stroke-width="2"><circle cx="90" cy="50" r="69" opacity=".17"/><circle cx="90" cy="50" r="42" opacity=".45"/><circle cx="90" cy="50" r="12" fill="#bfea70" stroke="none"/><circle cx="22" cy="50" r="5" fill="#bfea70" stroke="none"/><circle cx="145" cy="7" r="5" fill="#bfea70" stroke="none"/><circle cx="138" cy="103" r="5" fill="#bfea70" stroke="none"/><path d="M22 50H78 M103 40L145 7 M103 60L138 103"/></g>
+</svg>

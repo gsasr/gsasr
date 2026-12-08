@@ -1,36 +1,67 @@
-# Gabriel Santa Rosa
+<div align="center">
 
-**Executivo de RH · People Analytics · AI Builder aplicado a RH**
+![Gabriel Santa Rosa — personal applied AI portfolio](assets/portfolio-banner.svg)
 
-Trago experiência em gestão de pessoas, cultura e desenvolvimento de lideranças para a construção de ferramentas de IA. Trabalho com fluxos que podem ser testados, com fontes rastreáveis, saídas estruturadas e revisão humana quando o contexto exige.
+**HR Executive · ValoraLab Founder · Applied AI Builder**
 
-## Projetos em destaque
+*Building practical AI, analytics, and automation projects for people operations and business value.*
 
-### [Agente de onboarding em RH com CrewAI](https://github.com/gsasr/hr-onboarding-agent)
+[**Explore the onboarding project**](https://github.com/gsasr/hr-onboarding-agent) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [Public repositories](https://github.com/gsasr?tab=repositories&type=public)
 
-Quando as regras de onboarding estão dispersas, o RH precisa juntar tarefas, responsáveis e prazos antes de cada admissão. O agente monta um checklist por função, vincula cada tarefa à política correspondente e encaminha o resultado para revisão humana. Se faltar um dado obrigatório ou houver políticas conflitantes, o fluxo sinaliza o problema antes de gerar o checklist.
+**[Português](#português) | [English](#english)**
 
-**Experimente a demo com Python 3.12.** Clone o repositório e rode o cenário completo. Os dados e as políticas são fictícios. O modo de demonstração usa regras determinísticas e dispensa chave de API e dependências externas.
+</div>
 
-```bash
-git clone https://github.com/gsasr/hr-onboarding-agent.git
-cd hr-onboarding-agent
-python onboarding.py completo --demo --formato md
-```
+---
 
-[Veja os três cenários da demo](https://github.com/gsasr/hr-onboarding-agent#experimente-em-um-minuto) · [Como rodar com CrewAI](https://github.com/gsasr/hr-onboarding-agent#rodar-com-crewai)
+<a id="português"></a>
+## 🇧🇷 Estratégia de RH com capacidade real de construir
 
-| Projeto | O que você pode ver | Por onde começar |
+Sou **Gabriel Santa Rosa**, executivo de RH e fundador da **ValoraLab**. Minha trajetória conecta decisões de pessoas a eficiência organizacional, crescimento e resultados de negócio. Neste GitHub, exploro uma segunda competência complementar: **construir e avaliar aplicações de inteligência artificial**, com governança e responsabilidade humana.
+
+**Meu ponto de partida é o problema de negócio, não a tecnologia.** Os repositórios abaixo mostram artefatos executáveis, critérios de validação, documentação e limites conhecidos. Os experimentos usam apenas dados fictícios ou fontes públicas; não representam soluções nem propriedade intelectual da ValoraLab.
+
+### Aplicações em destaque
+
+| Projeto autoral / laboratório | Problema de RH ou negócio | Demonstração e evidências |
 | --- | --- | --- |
-| **[Nora](https://github.com/gsasr/dio-lab-nora-nr1)** | Assistente de orientação sobre NR-1 para RH e SST, com base versionada, citações e avaliação de recusas. | [Casos do conjunto de avaliação](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/data/golden_set.jsonl) · [Métricas](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/docs/04-metricas.md) |
-| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Pipeline em Python para transcrever áudio, validar JSON e confirmar o registro com uma pessoa antes de gravá-lo. | [Exemplo de reunião fictícia](https://github.com/gsasr/voice-intake-lab#exemplo-um-registro-de-reuni%C3%A3o-de-rh) · [Workflow de testes](https://github.com/gsasr/voice-intake-lab/actions/workflows/tests.yml) |
-| **[DIO Agent na Prática](https://github.com/gsasr/dio-agent-na-pratica)** | Experimento documentado com um agente educacional no Codex e no VS Code, com critérios de avaliação e resultados observados. | [Rubrica de avaliação](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/avaliacao.md) · [Validação prática](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/validacao-pratica.md) |
+| **[HR Onboarding Agent](https://github.com/gsasr/hr-onboarding-agent)** | Como estruturar onboarding com tarefas, prazos, políticas rastreáveis e supervisão humana? | **[Demo (ativação pendente)](https://gsasr.github.io/hr-onboarding-agent/)** · [Código Python/CrewAI](https://github.com/gsasr/hr-onboarding-agent/blob/main/onboarding.py) · [Arquitetura](https://github.com/gsasr/hr-onboarding-agent/blob/main/docs/ARCHITECTURE.md) |
+| **[Nora — NR-1 Lab](https://github.com/gsasr/dio-lab-nora-nr1)** | Como organizar orientação fundamentada e avaliar segurança de respostas sobre NR-1? | [Avaliações públicas](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/data/golden_set.jsonl) · [Métricas](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/docs/04-metricas.md) |
+| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Como transformar registros de áudio em dados estruturados, com validação humana antes do registro? | [Exemplo fictício](https://github.com/gsasr/voice-intake-lab#exemplo-um-registro-de-reuni%C3%A3o-de-rh) · [Testes](https://github.com/gsasr/voice-intake-lab/actions/workflows/tests.yml) |
+| **[DIO Agent na Prática](https://github.com/gsasr/dio-agent-na-pratica)** | Como avaliar um agente educacional de IA com critérios explícitos? | [Rubrica](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/avaliacao.md) · [Validação](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/validacao-pratica.md) |
 
-## Estudos que orientam os projetos
+### Como avalio uma entrega
 
-- **Agentes e aplicações de IA** · Inteligência Artificial na Prática, CrewAI Fundamentals e CI&T — Do Prompt ao Agente.
-- **Dados e engenharia** · Bradesco — GenAI & Dados, Python Fundamentals e Formação GitHub Certification.
+`Problema de negócio` → `Protótipo executável` → `Dados e testes` → `Limitações explícitas` → `Revisão humana`
 
-Os exemplos de RH publicados aqui usam dados fictícios ou fontes públicas.
+**IA real ≠ automação determinística ≠ exemplo pré-gerado.** Eu sinalizo essa distinção nos projetos, em vez de apresentar uma simulação como se fosse inferência de modelo em tempo real.
 
-[LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [Repositórios públicos](https://github.com/gsasr?tab=repositories&type=public)
+### Aprendizado aplicado
+
+Exploro **agentes inteligentes, Python, CrewAI, IA generativa, People Analytics e automação**. As formações da DIO e outros estudos direcionam os experimentos, mas **o portfólio é avaliado pelo que funciona**, não pelo número de certificados.
+
+**Contato profissional:** [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [ValoraLab](https://valoralab.com.br/) (atuação empresarial; projetos deste GitHub são independentes).
+
+---
+
+<a id="english"></a>
+## 🇺🇸 HR leadership, applied AI, measurable outcomes
+
+I'm **Gabriel Santa Rosa**, an HR executive and founder of **ValoraLab**. I work at the intersection of people strategy, organizational effectiveness, leadership, and business outcomes. This GitHub documents a complementary capability: **building and evaluating practical AI solutions for HR and business problems**.
+
+I approach each project from the **business challenge first** and publish executable examples, validation criteria, provenance, trade-offs, and explicit human checkpoints. All HR examples use fictional or public information and remain separate from ValoraLab's proprietary methods, code, and brand assets.
+
+### Selected public work
+
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **[HR Onboarding Agent](https://github.com/gsasr/hr-onboarding-agent)** | Deterministic, traceable HR workflows with a separate optional CrewAI integration | [Demo (pending activation)](https://gsasr.github.io/hr-onboarding-agent/) · [Architecture](https://github.com/gsasr/hr-onboarding-agent/blob/main/docs/ARCHITECTURE.md) |
+| **[Nora — NR-1 Lab](https://github.com/gsasr/dio-lab-nora-nr1)** | Evaluating policy-grounded answers and safe refusal behavior | [Evaluation dataset](https://github.com/gsasr/dio-lab-nora-nr1/blob/main/data/golden_set.jsonl) |
+| **[Voice Intake Lab](https://github.com/gsasr/voice-intake-lab)** | Speech-to-structured-data workflow with human confirmation | [Fictional example](https://github.com/gsasr/voice-intake-lab#exemplo-um-registro-de-reuni%C3%A3o-de-rh) |
+| **[DIO Agent na Prática](https://github.com/gsasr/dio-agent-na-pratica)** | Documented evaluation of an educational agent | [Evaluation rubric](https://github.com/gsasr/dio-agent-na-pratica/blob/main/docs/avaliacao.md) |
+
+**My principle:** technology can expand execution capacity, while judgment, governance, and responsibility remain human. I clearly distinguish **live AI inference**, **deterministic processing**, and **pre-generated outputs**.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [Browse public repositories](https://github.com/gsasr?tab=repositories&type=public)
+
+<sub>Independent personal portfolio. Fictional/public data only. No proprietary ValoraLab materials.</sub>
