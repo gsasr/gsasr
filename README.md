@@ -6,7 +6,7 @@
 
 *Building practical AI, analytics, and automation projects for people operations and business value.*
 
-[**Vitrine central (PT)**](https://gsasr.github.io/) · [**Portfolio (EN)**](https://gsasr.github.io/en/) · [**People Analytics AI Copilot**](https://gsasr.github.io/people-analytics-ai-copilot/) · [ValoraLab](https://valoralab.com.br/) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/)
+[**Vitrine central (PT)**](https://gsasr.github.io/) · [**Portfolio (EN)**](https://gsasr.github.io/en/) · [**Simulador de margem · Business simulator**](https://gsasr.github.io/human-capital-business-simulator/) · [ValoraLab](https://valoralab.com.br/) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/)
 
 **[Português](#português) | [English](#english)**
 
@@ -20,6 +20,10 @@
 Sou **Gabriel Santa Rosa**, executivo de RH e fundador da **ValoraLab**. Minha atuação na agenda de CHRO e Diretoria de RH conecta decisões de pessoas à eficiência organizacional, ao crescimento e aos resultados de negócio. Neste GitHub, exploro uma segunda competência complementar: **construir e avaliar aplicações de inteligência artificial**, com governança e responsabilidade humana.
 
 **Meu ponto de partida é o problema de negócio, não a tecnologia.** Os repositórios abaixo mostram artefatos executáveis, critérios de validação, documentação e limites conhecidos. Os experimentos usam apenas dados fictícios ou fontes públicas; não representam soluções nem propriedade intelectual da ValoraLab.
+
+### Uma decisão em três minutos
+
+**Dois planos atendem 98,2% dos pedidos. Por que um deixa R$ 483.760 a mais de resultado em 12 meses?** Na empresa fictícia Aurora, compare retenção e produtividade. Mude a demanda e confira que premissa sustenta a decisão. [Abrir o simulador](https://gsasr.github.io/human-capital-business-simulator/). Os valores são sintéticos.
 
 ### Cinco jornadas de RH e negócio
 
@@ -84,6 +88,10 @@ Exploro **agentes inteligentes, Python, CrewAI, IA generativa, People Analytics 
 I'm **Gabriel Santa Rosa**, an HR executive and founder of **ValoraLab**. My work spans the CHRO and HR Director agenda: people strategy, organizational effectiveness, leadership, and business outcomes. This GitHub documents a complementary capability: **building and evaluating practical AI solutions for HR and business problems**.
 
 I approach each project from the **business challenge first** and publish executable examples, validation criteria, provenance, trade-offs, and explicit human checkpoints. All HR examples use fictional or public information and remain separate from ValoraLab's proprietary methods, code, and brand assets.
+
+### A three-minute decision
+
+**Two plans fill 98.2% of orders, yet operating profit differs by R$483,760.** Compare retention and productivity in a fictional company, then change demand. [Open the simulator](https://gsasr.github.io/human-capital-business-simulator/) and select EN. All figures are synthetic.
 
 ### Five HR and business journeys
 
