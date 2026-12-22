@@ -2,11 +2,11 @@
 
 ![Gabriel Santa Rosa — personal applied AI portfolio](assets/portfolio-banner.svg)
 
-**HR Executive · ValoraLab Founder · Applied AI Builder**
+**Executivo de RH · Fundador da ValoraLab**
 
-*Building practical AI, analytics, and automation projects for people operations and business value.*
+*HR executive and founder of ValoraLab. Workforce planning, people analytics and AI governance.*
 
-[**Vitrine central (PT)**](https://gsasr.github.io/) · [**Portfolio (EN)**](https://gsasr.github.io/en/) · [**Simulador de margem · Business simulator**](https://gsasr.github.io/human-capital-business-simulator/) · [ValoraLab](https://valoralab.com.br/) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/)
+[**Portfólio em português**](https://gsasr.github.io/) · [**Portfolio in English**](https://gsasr.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/gabrielsantarosa/) · [RH de Valor](https://www.linkedin.com/newsletters/rh-de-valor-7311145806034604033) · [ValoraLab](https://valoralab.com.br/)
 
 **[Português](#português) | [English](#english)**
 
@@ -15,15 +15,21 @@
 ---
 
 <a id="português"></a>
-## 🇧🇷 Estratégia de RH com capacidade real de construir
+## Estratégia de pessoas. Decisões de negócio.
 
-Sou **Gabriel Santa Rosa**, executivo de RH e fundador da **ValoraLab**. Minha atuação na agenda de CHRO e Diretoria de RH conecta decisões de pessoas à eficiência organizacional, ao crescimento e aos resultados de negócio. Neste GitHub, exploro uma segunda competência complementar: **construir e avaliar aplicações de inteligência artificial**, com governança e responsabilidade humana.
+Sou **Gabriel Santa Rosa**, executivo de RH e fundador da ValoraLab. Trabalho com estratégia de pessoas, liderança e desempenho organizacional. Neste portfólio pessoal, construo simulações para testar escolhas de gestão e publico as evidências que me levam a adotar, revisar ou interromper uma proposta.
 
-**Meu ponto de partida é o problema de negócio, não a tecnologia.** Os repositórios abaixo mostram artefatos executáveis, critérios de validação, documentação e limites conhecidos. Os experimentos usam apenas dados fictícios ou fontes públicas; não representam soluções nem propriedade intelectual da ValoraLab.
+### Três decisões para explorar
 
-### Uma decisão em três minutos
+| Pergunta executiva | O que testar |
+|---|---|
+| Quando ampliar a equipe? | [Compare capacidade e margem](https://gsasr.github.io/human-capital-business-simulator/). Na empresa fictícia Aurora, dois planos atendem 98,2% dos pedidos e diferem em R$ 483.760 no resultado anual. |
+| O indicador sustenta a conclusão? | [Examine os dados de pessoas](https://gsasr.github.io/people-analytics-ai-copilot/). Confira os filtros e a base de cálculo antes de apresentar um diagnóstico. |
+| Quem pode autorizar uma mudança? | [Explore a arquitetura de RH](https://gsasr.github.io/hr-workflow-automation-lab/architecture.html). Em nove cenários sintéticos, veja onde a automação para e quem decide. |
 
-**Dois planos atendem 98,2% dos pedidos. Por que um deixa R$ 483.760 a mais de resultado em 12 meses?** Na empresa fictícia Aurora, compare retenção e produtividade. Mude a demanda e confira que premissa sustenta a decisão. [Abrir o simulador](https://gsasr.github.io/human-capital-business-simulator/). Os valores são sintéticos.
+**Uma decisão que mantive em teste.** A mudança de um marcador fictício alterou o encaminhamento em quatro de 64 pares de pedidos. Mantive a IA separada da execução. [Investigue os casos e simule uma contestação](https://gsasr.github.io/hr-workflow-automation-lab/responsible.html).
+
+Escrevo sobre gestão de pessoas, liderança e negócio na newsletter [RH de Valor](https://www.linkedin.com/newsletters/rh-de-valor-7311145806034604033). Os laboratórios usam dados sintéticos ou fontes públicas e são independentes da ValoraLab.
 
 ### Cinco jornadas de RH e negócio
 
@@ -83,15 +89,21 @@ Exploro **agentes inteligentes, Python, CrewAI, IA generativa, People Analytics 
 ---
 
 <a id="english"></a>
-## 🇺🇸 HR leadership, applied AI, measurable outcomes
+## People strategy. Business decisions.
 
-I'm **Gabriel Santa Rosa**, an HR executive and founder of **ValoraLab**. My work spans the CHRO and HR Director agenda: people strategy, organizational effectiveness, leadership, and business outcomes. This GitHub documents a complementary capability: **building and evaluating practical AI solutions for HR and business problems**.
+I’m **Gabriel Santa Rosa**, an HR executive and founder of ValoraLab. My work spans people strategy, leadership and organizational performance. In this independent portfolio, I build simulations to test management decisions and share the evidence behind recommendations, revisions and decisions to stop.
 
-I approach each project from the **business challenge first** and publish executable examples, validation criteria, provenance, trade-offs, and explicit human checkpoints. All HR examples use fictional or public information and remain separate from ValoraLab's proprietary methods, code, and brand assets.
+### Three decisions for HR leaders
 
-### A three-minute decision
+| Executive question | What to explore |
+|---|---|
+| When should we expand the team? | [Compare capacity and margin](https://gsasr.github.io/human-capital-business-simulator/) and select EN. At fictional company Aurora, two plans fill 98.2% of orders but differ by R$483,760 in annual operating profit. |
+| Does the metric support the conclusion? | [Explore workforce data](https://gsasr.github.io/people-analytics-ai-copilot/). Check filters and denominators before presenting a diagnosis. |
+| Who can authorize a change? | [Explore the HR architecture in Portuguese](https://gsasr.github.io/hr-workflow-automation-lab/architecture.html). Nine synthetic scenarios show where automation pauses and who decides. |
 
-**Two plans fill 98.2% of orders, yet operating profit differs by R$483,760.** Compare retention and productivity in a fictional company, then change demand. [Open the simulator](https://gsasr.github.io/human-capital-business-simulator/) and select EN. All figures are synthetic.
+**Why AI remains in the lab.** Changing a fictional attribute altered routing in four of 64 matched pairs. I kept AI separate from operational execution. [Inspect the cases and simulate an appeal in Portuguese](https://gsasr.github.io/hr-workflow-automation-lab/responsible.html).
+
+I write about leadership and business in my Portuguese newsletter [RH de Valor](https://www.linkedin.com/newsletters/rh-de-valor-7311145806034604033). The labs use synthetic data or public sources and are independent of ValoraLab.
 
 ### Five HR and business journeys
 
